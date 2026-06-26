@@ -1,0 +1,20 @@
+Return Patient by patient_id:
+
+SELECT full_name,phone,gender,round(sysdate - dob)
+FROM patients
+WHERE patient_id = [patient_id]
+
+Return all doctors:
+
+SELECT * FROM doctors
+
+Book Appointment:
+
+INSERT INTO appointments VALUES 
+(patient_id,doctor_id,appointment_date,appointment_time)
+
+Register New User(Transaction):
+
+INSERT INTO users VALUES (email,password_hash)
+INSERT INTO patients VALUES 
+(user_id,full_name,phone,dob,gender)
